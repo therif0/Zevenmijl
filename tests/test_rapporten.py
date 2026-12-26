@@ -5,6 +5,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from leeravontuur.kern import klok, rapporten, wachtwoord
+from leeravontuur.kern.modellen import gegeven_netjes
 from leeravontuur.kern.opslag import Opslag
 from leeravontuur.terminal import curriculum
 
@@ -152,6 +153,19 @@ class TestLogboek(unittest.TestCase):
         self.assertTrue(tekst.endswith("… → 1  (juist: 12 cm²)"), tekst)  # het antwoord blijft altijd staan
         a = dict(naam="Maal- en deeltafels", vraag="7 × 8 = ?", gegeven="54", verwacht="56", juist=False)
         self.assertEqual(rapporten.antwoord_tekst(a, 60), "Maal- en deeltafels · 7 × 8 = 54  (juist: 56)")
+
+    def test_gekleurde_vakjes_in_gewone_taal(self):
+        """In de lijst hoeveel vakjes (één regel, nooit over de rand), in de details welke. Een kommagetal blijft een kommagetal."""
+        juist = "de groene vakjes (rij,kolom: " + " ".join(f"{r},{k}" for r in range(8) for k in range(0, 9, 2)) + ")"
+        self.o.bewaar_antwoord(self.o.start_sessie(self.kind.id, "vrij", "wiskunde.data.grafieken", "5"), self.kind.id, "wiskunde.data.grafieken", "5",
+                               "vrij", "x:1", "Maak het staafdiagram af. ?", "0,9 1,9", False, verwacht=juist, uur="2026-10-25T10:00:00+00:00")
+        a = rapporten.antwoorden_lijst(self.o, self.kind.id)[0]
+        self.assertEqual((a["vraag"], a["gegeven"]), ("Maak het staafdiagram af.", "rij 1 en 2: vakje 10"))
+        self.assertEqual(a["verwacht"], "de groene vakjes (rij 1 tot 8: vakje 1, 3, 5, 7 en 9)")
+        self.assertEqual(rapporten.antwoord_tekst(a, 97), f"{a['naam']} · Maak het staafdiagram af. → 2 vakjes")
+        self.assertEqual(gegeven_netjes("0,9", "0,19"), "0,9")
+        lang = dict(naam="Geld", vraag="Hoeveel van elk?", gegeven="1, " * 40, verwacht="2, " * 40, juist=False)
+        self.assertLessEqual(len(rapporten.antwoord_tekst(lang, 97)), 97)
 
     def test_antwoorden_nieuwste_eerst(self):
         lijst = rapporten.antwoorden_lijst(self.o, self.kind.id)

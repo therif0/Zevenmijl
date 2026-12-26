@@ -128,9 +128,9 @@
 <rect x="944" y="134" width="9" height="18" fill="#262626"/>
 <rect x="953" y="134" width="18" height="18" fill="#00d75f"/>
 <rect x="971" y="134" width="54" height="18" fill="#262626"/>
-<rect x="1025" y="134" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="134" width="9" height="18" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="18" fill="#00875f"/>
-<rect x="1043" y="134" width="9" height="18" fill="#ffaf00"/>
+<rect x="1043" y="134" width="9" height="18" fill="#262626"/>
 <rect x="944" y="134" width="9" height="9" fill="#262626"/>
 <rect x="953" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="962" y="134" width="9" height="9" fill="#00d75f"/>
@@ -139,11 +139,10 @@
 <rect x="989" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="998" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1007" y="134" width="9" height="9" fill="#00d75f"/>
-<rect x="1016" y="134" width="9" height="9" fill="#ffd75f"/>
+<rect x="1016" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1043" y="134" width="9" height="9" fill="#262626"/>
-<rect x="1052" y="143" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="44" y="147" textLength="117" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff8700" font-weight="bold">─── van 77  =</text>
 <text x="179" y="147" textLength="126" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#eeeeee" font-weight="bold"> 1            </text>
@@ -152,11 +151,10 @@
 <text x="1079" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <rect x="26" y="152" width="558" height="18" fill="#303030"/>
 <rect x="953" y="152" width="18" height="18" fill="#262626"/>
-<rect x="971" y="152" width="54" height="18" fill="#00875f"/>
-<rect x="1025" y="152" width="9" height="18" fill="#262626"/>
-<rect x="1034" y="152" width="9" height="18" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="18" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="18" fill="#ffaf00"/>
+<rect x="971" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="980" y="152" width="36" height="18" fill="#00875f"/>
+<rect x="1016" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="152" width="18" height="18" fill="#262626"/>
 <rect x="944" y="152" width="9" height="9" fill="#262626"/>
 <rect x="953" y="152" width="9" height="9" fill="#00875f"/>
 <rect x="962" y="152" width="9" height="9" fill="#00d75f"/>
@@ -167,24 +165,23 @@
 <rect x="1007" y="152" width="9" height="9" fill="#262626"/>
 <rect x="1016" y="152" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="152" width="9" height="9" fill="#00d75f"/>
-<rect x="1034" y="152" width="9" height="9" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1052" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="9" fill="#ffaf00"/>
+<rect x="1034" y="152" width="9" height="9" fill="#00875f"/>
+<rect x="1043" y="152" width="9" height="9" fill="#262626"/>
 <text x="8" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="44" y="165" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff8700" font-weight="bold"> 7</text>
 <text x="593" y="165" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="899" y="165" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <rect x="26" y="170" width="558" height="18" fill="#303030"/>
+<rect x="980" y="170" width="9" height="18" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="18" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="18" fill="#ffaf00"/>
 <rect x="971" y="170" width="9" height="9" fill="#262626"/>
-<rect x="980" y="170" width="9" height="9" fill="#262626"/>
-<rect x="989" y="170" width="9" height="9" fill="#262626"/>
-<rect x="998" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1007" y="170" width="9" height="9" fill="#262626"/>
+<rect x="980" y="170" width="9" height="9" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="998" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="9" fill="#ffaf00"/>
 <rect x="1016" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1043" y="170" width="9" height="9" fill="#ffaf00"/>
-<rect x="1052" y="170" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="183" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="593" y="183" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="899" y="183" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
@@ -216,7 +213,7 @@
 <text x="899" y="255" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="255" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="273" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="35" y="273" textLength="423" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">✘ Niet juist. Het juiste antwoord is 11.  (2 s)</text>
+<text x="35" y="273" textLength="423" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">✘ Niet juist. Het juiste antwoord is 11.  (3 s)</text>
 <text x="593" y="273" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="899" y="273" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="273" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>

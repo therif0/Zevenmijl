@@ -19,6 +19,7 @@
 <rect x="359" y="116" width="405" height="18" fill="#303030"/>
 <text x="8" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="44" y="129" textLength="171" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff8700" font-weight="bold">88  +  81  +  12  =</text>
+<rect x="233" y="131" width="126" height="1" fill="#d0d0d0"/>
 <text x="773" y="129" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="800" y="129" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">3 x 4 = 12</text>
 <text x="1079" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>

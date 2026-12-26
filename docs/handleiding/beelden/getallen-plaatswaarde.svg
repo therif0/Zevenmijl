@@ -124,9 +124,9 @@
 <rect x="944" y="134" width="9" height="18" fill="#262626"/>
 <rect x="953" y="134" width="18" height="18" fill="#00d75f"/>
 <rect x="971" y="134" width="54" height="18" fill="#262626"/>
-<rect x="1025" y="134" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="134" width="9" height="18" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="18" fill="#00875f"/>
-<rect x="1043" y="134" width="9" height="18" fill="#ffaf00"/>
+<rect x="1043" y="134" width="9" height="18" fill="#262626"/>
 <rect x="944" y="134" width="9" height="9" fill="#262626"/>
 <rect x="953" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="962" y="134" width="9" height="9" fill="#00d75f"/>
@@ -135,20 +135,18 @@
 <rect x="989" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="998" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1007" y="134" width="9" height="9" fill="#00d75f"/>
-<rect x="1016" y="134" width="9" height="9" fill="#ffd75f"/>
+<rect x="1016" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1043" y="134" width="9" height="9" fill="#262626"/>
-<rect x="1052" y="143" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="899" y="147" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <rect x="953" y="152" width="18" height="18" fill="#262626"/>
-<rect x="971" y="152" width="54" height="18" fill="#00875f"/>
-<rect x="1025" y="152" width="9" height="18" fill="#262626"/>
-<rect x="1034" y="152" width="9" height="18" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="18" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="18" fill="#ffaf00"/>
+<rect x="971" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="980" y="152" width="36" height="18" fill="#00875f"/>
+<rect x="1016" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="152" width="18" height="18" fill="#262626"/>
 <rect x="944" y="152" width="9" height="9" fill="#262626"/>
 <rect x="953" y="152" width="9" height="9" fill="#00875f"/>
 <rect x="962" y="152" width="9" height="9" fill="#00d75f"/>
@@ -159,21 +157,20 @@
 <rect x="1007" y="152" width="9" height="9" fill="#262626"/>
 <rect x="1016" y="152" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="152" width="9" height="9" fill="#00d75f"/>
-<rect x="1034" y="152" width="9" height="9" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1052" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="9" fill="#ffaf00"/>
+<rect x="1034" y="152" width="9" height="9" fill="#00875f"/>
+<rect x="1043" y="152" width="9" height="9" fill="#262626"/>
 <text x="8" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="899" y="165" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
+<rect x="980" y="170" width="9" height="18" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="18" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="18" fill="#ffaf00"/>
 <rect x="971" y="170" width="9" height="9" fill="#262626"/>
-<rect x="980" y="170" width="9" height="9" fill="#262626"/>
-<rect x="989" y="170" width="9" height="9" fill="#262626"/>
-<rect x="998" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1007" y="170" width="9" height="9" fill="#262626"/>
+<rect x="980" y="170" width="9" height="9" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="998" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="9" fill="#ffaf00"/>
 <rect x="1016" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1043" y="170" width="9" height="9" fill="#ffaf00"/>
-<rect x="1052" y="170" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="183" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="35" y="183" textLength="468" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">✘ Niet juist. Het juiste antwoord is 2000030.  (2 s)</text>
 <text x="899" y="183" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
@@ -205,51 +202,45 @@
 <text x="872" y="291" textLength="45" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676"> ├─╮│</text>
 <text x="1079" y="291" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="26" y="309" textLength="126" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">▸ PLAATSWAARDE</text>
+<text x="26" y="309" textLength="189" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">▸ Getallen in woorden</text>
 <text x="899" y="309" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="26" y="327" textLength="315" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">    M  HD  TD  D  H  T  E , t  h  d</text>
+<text x="17" y="327" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0"> Welke stukken hoor je: miljoen, duizend, de rest? Hoeveel cijfers komen er na de duizend?        </text>
 <text x="899" y="327" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="345" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     M = miljoenen, HD = honderdduizendtallen, TD = tienduizendtallen,                            </text>
+<text x="26" y="345" textLength="558" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  Schrijf in cijfers: driehonderdzestigduizend vijfhonderdtwee</text>
 <text x="899" y="345" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="363" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     D = duizendtallen, H = honderdtallen, T = tientallen, E = eenheden,                          </text>
+<text x="26" y="363" textLength="324" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  driehonderdzestigduizend = 360 000</text>
 <text x="899" y="363" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="381" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     t = tienden, h = honderdsten, d = duizendsten                                                </text>
+<text x="26" y="381" textLength="207" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  vijfhonderdtwee = 502</text>
 <text x="899" y="381" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="399" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Nog groter dan M: TM = tienmiljoenen.                                                        </text>
+<text x="26" y="399" textLength="225" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  360 000 + 502 = 360 502</text>
 <text x="899" y="399" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="417" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="417" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     In 3 405,7 is de 4 vierhonderd waard (4 H), de 7 zeven tienden (0,7).                        </text>
 <text x="899" y="417" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="417" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="435" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="435" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Lezen per groepje van drie: 4 070 = vierduizend zeventig (de 0 zeg je niet).                 </text>
 <text x="899" y="435" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="435" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="453" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="453" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Aaneen tot duizend, daarna een spatie: tweeduizend vierhonderd, drie miljoen.                </text>
 <text x="899" y="453" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="453" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="471" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="471" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Herstructureren: 13 T = 1 H + 3 T, dus 4 H + 13 T + 5 E = 535.                               </text>
 <text x="899" y="471" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="471" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="489" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="489" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     1 miljoen = 1 000 000 · 1 miljard = 1 000 000 000 · 2,5 miljoen = 2 500 000                  </text>
 <text x="899" y="489" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="489" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="507" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="507" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Romeins: I 1 · V 5 · X 10 · L 50 · C 100 · D 500 · M 1000; IV = 4, XC = 90.                  </text>
 <text x="899" y="507" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="507" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="525" textLength="1080" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">╰──────────────────────────────────────────────────────────────────────────────────────────────────╯╰──────────────────╯</text>

@@ -16,7 +16,7 @@
 <text x="44" y="93" textLength="396" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">Maal- en deeltafels · Normaal (5de leerjaar)</text>
 <text x="1079" y="93" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="111" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="44" y="111" textLength="405" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">★ Je verdiende 65 punten. Je hebt er nu 1855.</text>
+<text x="44" y="111" textLength="405" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">★ Je verdiende 65 punten. Je hebt er nu 2345.</text>
 <text x="1079" y="111" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="44" y="129" textLength="477" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">In één keer afgemaakt: 5 punten extra (al meegeteld).</text>
@@ -43,18 +43,19 @@
 <text x="8" y="273" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="1079" y="273" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="291" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="44" y="291" textLength="414" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">Vraag 1:  Hoeveel is het quotiënt van 56 en 7?</text>
+<text x="44" y="291" textLength="648" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">Vraag 1:  Welke bewerking past?  Een taart kost 7 euro. Emre koopt er 8.</text>
 <text x="1079" y="291" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="44" y="309" textLength="306" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">   ✘ Jij schreef: 1    Juist is: 8</text>
+<text x="44" y="309" textLength="432" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">   ✘ Jij schreef: a) 8 + 7    Juist is: c) 8 × 7</text>
 <text x="1079" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="327" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      Het quotiënt van 56 en 7 is de uitkomst van een deling: 56 : 7 = 8.                                             </text>
+<text x="17" y="327" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      Lees nog eens: komt er iets bij, gaat er iets af, zijn het groepjes van evenveel, of wordt er verdeeld?         </text>
 <text x="1079" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="345" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      som = +   verschil = −   product = ×   quotiënt = :                                                             </text>
+<text x="17" y="345" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      Groepjes van evenveel: vermenigvuldigen.                                                                        </text>
 <text x="1079" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
+<text x="17" y="363" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      8 × 7                                                                                                           </text>
 <text x="1079" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="1079" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>

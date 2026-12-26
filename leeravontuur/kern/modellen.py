@@ -826,6 +826,20 @@ def raster_netjes(tekst):
     return re.sub(r"\(rij,kolom: ([\d, ]+)\)", lambda m: f"({raster_zin(raster_vakjes(m.group(1)))})", tekst or "")
 
 
+def gegeven_netjes(gegeven, verwacht):
+    """Wat het kind antwoordde, zoals we het tonen: gekleurde vakjes ("0,9 1,9") in dezelfde taal als het juiste antwoord ernaast."""
+    kaal = (gegeven or "").strip()
+    if "groene vakjes" in (verwacht or "") and re.fullmatch(r"\d+,\d+( \d+,\d+)*", kaal):
+        return raster_zin(raster_vakjes(kaal))
+    return raster_netjes(kaal)
+
+
+def raster_kort(tekst):
+    """Voor een lijst met één regel per antwoord: "de groene vakjes (rij 1: vakje 10 en 11)" -> "2 vakjes". Een ander antwoord blijft."""
+    n = len(raster_vakjes(tekst)) if re.search(r"rij [^:·]+: vakje ", tekst or "") else 0
+    return f"{n} vakje{'s' if n != 1 else ''}" if n else tekst
+
+
 def lees_raster(tekst):
     """Leest de vakjes terug als raster_tekst, of None."""
     vakjes = raster_vakjes(tekst)

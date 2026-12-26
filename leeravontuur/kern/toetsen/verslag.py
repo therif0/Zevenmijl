@@ -12,6 +12,7 @@ from pathlib import Path
 
 from ... import NAAM
 from .. import catalogus, klok, leerjaren, reeks
+from ..modellen import gegeven_netjes
 from . import afname as AF
 from . import matrijs as M
 from . import resultaat as RS
@@ -138,10 +139,10 @@ def _vraag(x):
     teken, rol = TEKEN[x.hoe]
     a = x.staat.antwoord
     uit = [(f"  {teken} {x.nummer:>2}  {reeks.toon_vraag(x.vraag)}", rol)]
-    zin = f"{a['gegeven']}" if a else "geen antwoord"
+    zin = gegeven_netjes(a["gegeven"], x.vraag.verwacht) if a else "geen antwoord"
     if x.eerst != RS.GOED:
         zin += f"  (juist: {x.vraag.verwacht})"
-    uit.append((f"        {zin}  ·  {duur(x.staat.tijd)}" + (f"  ·  veranderd, eerst {_vorige(x.staat)}" if x.staat.vorige else ""), "dim"))
+    uit.append((f"        {zin}  ·  {duur(x.staat.tijd)}" + (f"  ·  veranderd, eerst {_vorige(x)}" if x.staat.vorige else ""), "dim"))
     if x.hoe != x.eerst:
         uit.append((f"        {verbeterd(x)}", "accent"))
     return uit
@@ -151,8 +152,8 @@ def verbeterd(x):
     return HOE[x.hoe] + (f": {x.reden}" if x.reden else "")
 
 
-def _vorige(staat):
-    return M.opsomming(dict.fromkeys(a["gegeven"] for a in staat.vorige))
+def _vorige(x):
+    return M.opsomming(dict.fromkeys(gegeven_netjes(a["gegeven"], x.vraag.verwacht) for a in x.staat.vorige))
 
 
 # ---- één antwoord -----------------------------------------------------------------------------------------------------------
@@ -160,7 +161,7 @@ def _vorige(staat):
 def antwoord(x, wie="Antwoord"):
     """Wat het kind met één vraag deed: naast de vraag, boven de uitwerking."""
     a, (teken, rol) = x.staat.antwoord, TEKEN[x.eerst]
-    uit = [(f"{wie}: {a['gegeven']} {teken}" if a else f"{wie}: {teken} niets ingevuld", rol)]
+    uit = [(f"{wie}: {gegeven_netjes(a['gegeven'], x.vraag.verwacht)} {teken}" if a else f"{wie}: {teken} niets ingevuld", rol)]
     if x.hoe != x.eerst:
         uit.append((f"{TEKEN[x.hoe][0]} {verbeterd(x)}", "accent"))
     if a and a["diagnose"] and x.hoe == RS.FOUT:
@@ -172,7 +173,7 @@ def bij_antwoord(x):
     """Wat alleen de leraar ziet: de tijd, wat het kind veranderde, en het klad."""
     uit = [(f"Tijd: {duur(x.staat.tijd)}", "dim")]
     if x.staat.vorige:
-        uit.append((f"Eerst: {_vorige(x.staat)}", "dim"))
+        uit.append((f"Eerst: {_vorige(x)}", "dim"))
     if kladje := RS.klad(x.staat.antwoord):
         uit += [("", ""), ("Klad:", "bold"), *((f"  {k}", "") for k in kladje)]
     return uit
@@ -215,7 +216,7 @@ def klas(resultaten):
     for m in moeilijk:
         bijna = m.aantal >= MOEILIJK_VANAF and 3 * m.fout >= 2 * m.aantal
         uit.append((f"  {m.fout} van {m.aantal} niet juist  ·  vraag {m.nummer}  {reeks.toon_vraag(m.vraag)}", "fout" if bijna else ""))
-        fout = "  ·  ".join(f"{g} ({n}×)" if n > 1 else g for g, n in m.antwoorden)
+        fout = "  ·  ".join(g + (f" ({n}×)" if n > 1 else "") for g, n in ((gegeven_netjes(g, m.vraag.verwacht), n) for g, n in m.antwoorden))
         uit.append((f"        juist: {m.vraag.verwacht}" + (f"  ·  zij typten: {fout}" if fout else ""), "dim"))
     return uit
 
@@ -243,7 +244,7 @@ def exporteer(resultaten, map_, titel):
             for x in r.regels:
                 a = x.staat.antwoord or {}
                 w.writerow([r.kind.naam, r.afname.poging, x.nummer, M.naam(toets.matrijs.regels[x.stuk.regel]), reeks.toon_vraag(x.vraag),
-                            a.get("gegeven", ""), x.vraag.verwacht, x.hoe, punten(x.punten), x.meest, x.reden,
+                            gegeven_netjes(a.get("gegeven"), x.vraag.verwacht), x.vraag.verwacht, x.hoe, punten(x.punten), x.meest, x.reden,
                             catalogus.denkfout(a["diagnose"]) if a.get("diagnose") and x.hoe == RS.FOUT else "", round(x.staat.tijd)])
     alles.write_text(json.dumps([_gegevens(r) for r in resultaten], ensure_ascii=False, indent=1), encoding="utf-8")
     return txt, tabel, alles

@@ -18,6 +18,7 @@ from ..kern import vervagen as VV
 from ..kern.frans import taalniveau as FT
 from ..kern.getal import met_eenheid
 from ..kern.klad import analyseer
+from ..kern.modellen import gegeven_netjes
 from ..kern.rapporten import seconden
 from ..kern.werkwijze import LOF, MEER_HULP, bewaard_tekst, tip_titel
 from .nog_niet import NogNiet
@@ -728,7 +729,7 @@ class Oefenaar(OefenScherm, TaalVakken, VraagstukVakken, NogNiet):
         o, v = r["o"], r["v"]
         regels = [(f"Vraag {i + 1}:  {reeks.toon_vraag(v)}", "bold")]
         juist = getattr(v, "verwacht", None) or o.verwacht_tekst(v)
-        regels.append((f"   ✘ Jij schreef: {r['antw'].strip()}    Juist is: {juist}", "fout"))
+        regels.append((f"   ✘ Jij schreef: {gegeven_netjes(r['antw'], juist)}    Juist is: {juist}", "fout"))
         d = r.get("d") or o.diagnose(v, o.lees_vraag(v, r["antw"]))
         if d:   # Frans op Moeilijk: de melding en de uitleg in het Frans, zoals tijdens de vraag (#180)
             regels.append(("   " + FT.toon(d[1], v), ""))
