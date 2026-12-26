@@ -1574,20 +1574,17 @@
   "zakhorloge": {
    "naam": "Zakhorloge",
    "anker": "mond",
-   "dy": -1,
-   "dx": 5,
+   "dy": 2,
+   "dx": 0,
    "pixels": [
-    "Y.....",
-    ".Y.GG.",
-    "..GWWG",
-    "..GWBG",
-    "...GG."
+    "Y....Y",
+    ".GWWG.",
+    ".GWBG."
    ],
    "klein": {
-    "y": 5,
+    "y": 6,
     "pixels": [
-     "......YG",
-     "......GW"
+     "..GWG.."
     ]
    }
   },

@@ -144,6 +144,7 @@ class TestLogboek(unittest.TestCase):
     def test_vraag_netjes_en_te_lang(self):
         self.assertEqual(rapporten.vraag_netjes("195 min = ? u ? min ?"), "195 min = ? u ? min")
         self.assertEqual(rapporten.vraag_netjes("7 × 8 = ?"), "7 × 8 = ?")
+        self.assertEqual(rapporten.vraag_netjes("Emre koopt er 8. ?"), "Emre koopt er 8.")
         a = dict(naam="Oppervlakte en omtrek", vraag="Hoe groot is de oppervlakte van de figuur?", gegeven="1",
                  verwacht="12 cm²", juist=False)
         tekst = rapporten.antwoord_tekst(a, 50)

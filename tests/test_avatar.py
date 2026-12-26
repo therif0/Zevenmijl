@@ -43,6 +43,16 @@ class TestAvatar(unittest.TestCase):
                 for k in rij:
                     self.assertTrue(k is None or KLEUR.fullmatch(k), k)
 
+    def test_het_zakhorloge_hangt_onder_de_mond(self):
+        """Het hing ooit met zijn ketting aan de mond: dan lijkt het of het maatje rookt."""
+        for vorm in A.onderdelen()["vormen"]:
+            for u in A.onderdelen()["uitdrukkingen"]:
+                zonder, met = A.teken({"vorm": vorm}, u), A.teken({"vorm": vorm, "accessoire": "zakhorloge"}, u)
+                mond = max(y for y, (a, b) in enumerate(zip(A.teken({"vorm": vorm}, "blij"), A.teken({"vorm": vorm}, "oeps"))) if a != b)
+                horloge = [y for y in range(A.GROOTTE) if zonder[y] != met[y]]
+                self.assertEqual(len(horloge), 3, (vorm, u))
+                self.assertGreater(min(horloge), mond, (vorm, u))
+
     def test_nieuwe_patronen_vallen_binnen_het_raster(self):
         d = A.onderdelen()
         for groep in ("gezicht", "kleding", "hand", "aura"):

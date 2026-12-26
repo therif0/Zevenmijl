@@ -374,7 +374,7 @@ def _(d):
     oefen(d, 1, 3)
     d.wacht("Vrij oefenen")
     for _ in range(40):  # een getal dat tussen twee streepjes ligt
-        d.zoek("Duid", OPNIEUW)
+        d.zoek("Duid", OPNIEUW, keer=150)
         t = scherm_tekst(d)
         x = Decimal(re.search(r"Duid (-?[\d,]+) aan", t).group(1).replace(",", "."))
         regels = t.split("\n")

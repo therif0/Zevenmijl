@@ -726,7 +726,7 @@ class Oefenaar(OefenScherm, TaalVakken, VraagstukVakken, NogNiet):
     def fout_regels(i, r):
         """De regels bij een fout in het resultaat: de vraag, wat het kind schreef, de denkfout en de uitleg."""
         o, v = r["o"], r["v"]
-        regels = [(f"Vraag {i + 1}:  {reeks.vraagtekst(v)}", "bold")]
+        regels = [(f"Vraag {i + 1}:  {reeks.toon_vraag(v)}", "bold")]
         juist = getattr(v, "verwacht", None) or o.verwacht_tekst(v)
         regels.append((f"   ✘ Jij schreef: {r['antw'].strip()}    Juist is: {juist}", "fout"))
         d = r.get("d") or o.diagnose(v, o.lees_vraag(v, r["antw"]))

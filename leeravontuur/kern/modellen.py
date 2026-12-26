@@ -782,9 +782,48 @@ def raster_tekst(vakjes):
     return " ".join(f"{r},{k}" for r, k in sorted(vakjes))
 
 
+def _reeks(getallen):
+    """[1, 2, 3, 5] -> "1 tot 3 en 5", [1, 2] -> "1 en 2"."""
+    uit = []
+    for g in getallen:
+        if uit and g == uit[-1][-1] + 1:
+            uit[-1].append(g)
+        else:
+            uit.append([g])
+    delen = [d for r in uit for d in ([f"{r[0]} tot {r[-1]}"] if len(r) > 2 else map(str, r))]
+    return " en ".join([", ".join(delen[:-1]), delen[-1]] if len(delen) > 1 else delen)
+
+
+def raster_zin(vakjes):
+    """De vakjes zoals een ouder ze leest, geteld vanaf 1, van boven en van links: "rij 1 en 2: vakje 10 tot 12 · rij 3: vakje 4"."""
+    per_rij, groepen = {}, []
+    for r, k in sorted(vakjes):
+        per_rij.setdefault(r + 1, []).append(k + 1)
+    for r, kolommen in per_rij.items():
+        if groepen and groepen[-1][1] == kolommen and groepen[-1][0][-1] == r - 1:
+            groepen[-1][0].append(r)
+        else:
+            groepen.append(([r], kolommen))
+    return " · ".join(f"rij {_reeks(rijen)}: vakje {_reeks(kolommen)}" for rijen, kolommen in groepen)
+
+
+def _getallen_van(reeks):
+    """_reeks terug: "1 tot 3 en 5" -> [1, 2, 3, 5]."""
+    return [g for a, b in re.findall(r"(\d+)(?: tot (\d+))?", reeks) for g in range(int(a), int(b or a) + 1)]
+
+
 def raster_vakjes(tekst):
-    """De vakjes {(rij, kolom)} van "0,3 1,3", ook midden in een zin."""
+    """De vakjes {(rij, kolom)} van "0,3 1,3" of van een raster_zin, ook midden in een zin."""
+    zin = re.findall(r"rij ([^:·]+): vakje ([^·)]+)", tekst or "")
+    if zin:
+        return {(r - 1, k - 1) for rijen, kolommen in zin for r in _getallen_van(rijen) for k in _getallen_van(kolommen)}
     return {(int(r), int(k)) for r, k in re.findall(r"(\d+),(\d+)", tekst or "")}
+
+
+def raster_netjes(tekst):
+    """Een antwoord zoals we het tonen. In een vraag, een toets en een bewaard antwoord staat "(rij,kolom: 0,9 0,10)"; dat blijft zo (de
+    vingerafdruk van een toets hangt eraan vast), maar niemand leest het graag."""
+    return re.sub(r"\(rij,kolom: ([\d, ]+)\)", lambda m: f"({raster_zin(raster_vakjes(m.group(1)))})", tekst or "")
 
 
 def lees_raster(tekst):

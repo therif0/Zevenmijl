@@ -137,7 +137,7 @@ def _tijdlijn(r):
 def _vraag(x):
     teken, rol = TEKEN[x.hoe]
     a = x.staat.antwoord
-    uit = [(f"  {teken} {x.nummer:>2}  {reeks.vraagtekst(x.vraag)}", rol)]
+    uit = [(f"  {teken} {x.nummer:>2}  {reeks.toon_vraag(x.vraag)}", rol)]
     zin = f"{a['gegeven']}" if a else "geen antwoord"
     if x.eerst != RS.GOED:
         zin += f"  (juist: {x.vraag.verwacht})"
@@ -214,7 +214,7 @@ def klas(resultaten):
         return uit + [("  ✔ Iedereen had alles juist.", "goed")]
     for m in moeilijk:
         bijna = m.aantal >= MOEILIJK_VANAF and 3 * m.fout >= 2 * m.aantal
-        uit.append((f"  {m.fout} van {m.aantal} niet juist  ·  vraag {m.nummer}  {reeks.vraagtekst(m.vraag)}", "fout" if bijna else ""))
+        uit.append((f"  {m.fout} van {m.aantal} niet juist  ·  vraag {m.nummer}  {reeks.toon_vraag(m.vraag)}", "fout" if bijna else ""))
         fout = "  ·  ".join(f"{g} ({n}×)" if n > 1 else g for g, n in m.antwoorden)
         uit.append((f"        juist: {m.vraag.verwacht}" + (f"  ·  zij typten: {fout}" if fout else ""), "dim"))
     return uit
@@ -242,7 +242,7 @@ def exporteer(resultaten, map_, titel):
         for r in resultaten:
             for x in r.regels:
                 a = x.staat.antwoord or {}
-                w.writerow([r.kind.naam, r.afname.poging, x.nummer, M.naam(toets.matrijs.regels[x.stuk.regel]), reeks.vraagtekst(x.vraag),
+                w.writerow([r.kind.naam, r.afname.poging, x.nummer, M.naam(toets.matrijs.regels[x.stuk.regel]), reeks.toon_vraag(x.vraag),
                             a.get("gegeven", ""), x.vraag.verwacht, x.hoe, punten(x.punten), x.meest, x.reden,
                             catalogus.denkfout(a["diagnose"]) if a.get("diagnose") and x.hoe == RS.FOUT else "", round(x.staat.tijd)])
     alles.write_text(json.dumps([_gegevens(r) for r in resultaten], ensure_ascii=False, indent=1), encoding="utf-8")
@@ -264,7 +264,7 @@ def _gegevens(r):
     return {"toets": r.toets.id, "titel": r.toets.matrijs.titel, "kind": r.kind.naam, "poging": af.poging, "versie": af.versie,
             "stand": af.staat, "begin": af.begin, "einde": af.einde, "limiet": af.limiet, "aanpassing": af.aanpassing.teksten, "gewerkt": round(af.gebruikt),
             "vrijgegeven": r.vrijgegeven, "gebeurd": af.gebeurd,
-            "vragen": [{"nummer": x.nummer, "vraag": reeks.vraagtekst(x.vraag), "juist": x.vraag.verwacht, "resultaat": x.hoe, "eerst": x.eerst,
+            "vragen": [{"nummer": x.nummer, "vraag": reeks.toon_vraag(x.vraag), "juist": x.vraag.verwacht, "resultaat": x.hoe, "eerst": x.eerst,
                         "reden": x.reden, "punten": float(x.punten), "op": x.meest, "tijd": round(x.staat.tijd),
                         "antwoord": (x.staat.antwoord or {}).get("gegeven"), "vorige": [a["gegeven"] for a in x.staat.vorige],
                         "klad": RS.klad(x.staat.antwoord)} for x in r.regels]}

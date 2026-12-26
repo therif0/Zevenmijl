@@ -369,7 +369,7 @@ Stop je een reeks in het midden met `Esc`, dan blijven de antwoorden die je al g
 | 5 juist op rij | +10 |
 | Een reeks van 10 zonder fout | +20 |
 | Een onderwerp beheerst in de herhaalbak | +15 |
-| Per tip (`?`) | −2 (je krijgt er altijd minstens 2) |
+| Per tip (`F1`) | −2 (je krijgt er altijd minstens 2) |
 | Het klad helemaal juist | +2 |
 | Pas juist na een tweede kans | de helft |
 | Een vraagstuk | eigen regels: zie [Vraagstukken](wiskunde/vraagstukken.md#punten) |
