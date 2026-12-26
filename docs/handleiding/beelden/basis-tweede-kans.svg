@@ -89,8 +89,8 @@
 <text x="8" y="111" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="899" y="111" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="111" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<rect x="26" y="116" width="144" height="18" fill="#303030"/>
-<rect x="296" y="116" width="594" height="18" fill="#303030"/>
+<rect x="26" y="116" width="126" height="18" fill="#303030"/>
+<rect x="278" y="116" width="612" height="18" fill="#303030"/>
 <rect x="935" y="116" width="9" height="18" fill="#00875f"/>
 <rect x="944" y="116" width="9" height="18" fill="#262626"/>
 <rect x="953" y="116" width="36" height="18" fill="#00d75f"/>
@@ -115,16 +115,17 @@
 <rect x="1052" y="116" width="9" height="9" fill="#00d75f"/>
 <rect x="1061" y="116" width="9" height="9" fill="#00875f"/>
 <text x="8" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="44" y="129" textLength="108" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff8700" font-weight="bold">630  :  9  =</text>
+<text x="44" y="129" textLength="90" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff8700" font-weight="bold">5  ×  9  =</text>
+<rect x="152" y="131" width="126" height="1" fill="#d0d0d0"/>
 <text x="899" y="129" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <rect x="26" y="134" width="864" height="18" fill="#303030"/>
 <rect x="944" y="134" width="9" height="18" fill="#262626"/>
 <rect x="953" y="134" width="54" height="18" fill="#00d75f"/>
 <rect x="1007" y="134" width="18" height="18" fill="#262626"/>
-<rect x="1025" y="134" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="134" width="9" height="18" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="18" fill="#00875f"/>
-<rect x="1043" y="134" width="9" height="18" fill="#ffaf00"/>
+<rect x="1043" y="134" width="9" height="18" fill="#262626"/>
 <rect x="944" y="134" width="9" height="9" fill="#262626"/>
 <rect x="953" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="962" y="134" width="9" height="9" fill="#00d75f"/>
@@ -133,20 +134,18 @@
 <rect x="989" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="998" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1007" y="134" width="9" height="9" fill="#00d75f"/>
-<rect x="1016" y="134" width="9" height="9" fill="#ffd75f"/>
+<rect x="1016" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1034" y="134" width="9" height="9" fill="#00d75f"/>
 <rect x="1043" y="134" width="9" height="9" fill="#262626"/>
-<rect x="1052" y="143" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="899" y="147" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <rect x="953" y="152" width="18" height="18" fill="#262626"/>
-<rect x="971" y="152" width="54" height="18" fill="#00875f"/>
-<rect x="1025" y="152" width="9" height="18" fill="#262626"/>
-<rect x="1034" y="152" width="9" height="18" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="18" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="18" fill="#ffaf00"/>
+<rect x="971" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="980" y="152" width="36" height="18" fill="#00875f"/>
+<rect x="1016" y="152" width="9" height="18" fill="#ffd75f"/>
+<rect x="1025" y="152" width="18" height="18" fill="#262626"/>
 <rect x="944" y="152" width="9" height="9" fill="#262626"/>
 <rect x="953" y="152" width="9" height="9" fill="#00875f"/>
 <rect x="962" y="152" width="9" height="9" fill="#00d75f"/>
@@ -157,21 +156,20 @@
 <rect x="1007" y="152" width="9" height="9" fill="#00d75f"/>
 <rect x="1016" y="152" width="9" height="9" fill="#00d75f"/>
 <rect x="1025" y="152" width="9" height="9" fill="#00d75f"/>
-<rect x="1034" y="152" width="9" height="9" fill="#ffaf00"/>
-<rect x="1043" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1052" y="152" width="9" height="9" fill="#ffffff"/>
-<rect x="1061" y="152" width="9" height="9" fill="#ffaf00"/>
+<rect x="1034" y="152" width="9" height="9" fill="#00875f"/>
+<rect x="1043" y="152" width="9" height="9" fill="#262626"/>
 <text x="8" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="899" y="165" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
+<rect x="980" y="170" width="9" height="18" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="18" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="18" fill="#ffaf00"/>
 <rect x="971" y="170" width="9" height="9" fill="#262626"/>
-<rect x="980" y="170" width="9" height="9" fill="#262626"/>
-<rect x="989" y="170" width="9" height="9" fill="#262626"/>
-<rect x="998" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1007" y="170" width="9" height="9" fill="#262626"/>
+<rect x="980" y="170" width="9" height="9" fill="#ffaf00"/>
+<rect x="989" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="998" y="170" width="9" height="9" fill="#ffffff"/>
+<rect x="1007" y="170" width="9" height="9" fill="#ffaf00"/>
 <rect x="1016" y="170" width="9" height="9" fill="#262626"/>
-<rect x="1043" y="170" width="9" height="9" fill="#ffaf00"/>
-<rect x="1052" y="170" width="9" height="9" fill="#ffaf00"/>
 <text x="8" y="183" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="35" y="183" textLength="315" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ff5f5f" font-weight="bold">✘ Nog niet juist. Probeer nog eens.</text>
 <text x="899" y="183" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
@@ -207,27 +205,26 @@
 <text x="872" y="291" textLength="45" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676"> ├─╮│</text>
 <text x="1079" y="291" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="26" y="309" textLength="72" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">▸ TAFELS</text>
+<text x="26" y="309" textLength="198" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">▸ Een tafel uitrekenen</text>
 <text x="899" y="309" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="309" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="327" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     × 9  = × 10 en dan één keer eraf:  9 × 7 = 70 − 7 = 63                                       </text>
+<text x="17" y="327" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0"> Welke tafel ken je al? Reken van daaruit verder.                                                 </text>
 <text x="899" y="327" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="327" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="345" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     × 5  = de helft van × 10:          5 × 8 = 80 : 2 = 40                                       </text>
+<text x="26" y="345" textLength="63" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  3 × 4</text>
 <text x="899" y="345" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="345" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="363" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     × 4  = twee keer verdubbelen:       4 × 6 → 12 → 24                                          </text>
+<text x="26" y="363" textLength="99" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  3 + 3 = 6</text>
 <text x="899" y="363" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="381" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     7 × 80 = 7 × 8 = 56, en dan × 10 = 560                                                       </text>
+<text x="26" y="381" textLength="108" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0" font-weight="bold">  6 + 6 = 12</text>
 <text x="899" y="381" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="399" textLength="882" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">     Delen = omgekeerd vermenigvuldigen: 56 : 7 = ? → 7 × 8 = 56, dus 8                           </text>
 <text x="899" y="399" textLength="18" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">││</text>
 <text x="1079" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="417" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>

@@ -1267,7 +1267,7 @@
   ]
  },
  "kern/modellen.py": {
-  "vingerafdruk": "f133aa26f22bfb1c",
+  "vingerafdruk": "5d2fa2d4b0aab3b6",
   "goed": [
    "ABCDEFGHIJ",
    "Md",
@@ -2385,14 +2385,12 @@
   ]
  },
  "papier/schermbeeld.py": {
-  "vingerafdruk": "5b46712993a86acd",
+  "vingerafdruk": "0b57270bd2b0f336",
   "goed": [
    "bold",
    "fill",
    "font-weight",
-   "opacity",
-   "text-decoration",
-   "underline"
+   "opacity"
   ]
  },
  "papier/tekenen.py": {

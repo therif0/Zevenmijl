@@ -80,14 +80,15 @@ def naar_svg(raster, titel=""):
                 x += 1
                 continue
             stuk = "".join(c[0] for c in rij[x:eind])
+            fg, vet, dim, onderlijnd = stijl
             if stuk.strip():
-                fg, vet, dim, ul = stijl
                 attr = f' fill="{fg or VOOR}"'
                 attr += ' font-weight="bold"' if vet else ""
                 attr += ' opacity="0.6"' if dim else ""
-                attr += ' text-decoration="underline"' if ul else ""
                 uit.append(f'<text x="{RAND + x * CW}" y="{top + CH - 5}" textLength="{(eind - x) * CW}" '
                            f'lengthAdjust="spacingAndGlyphs" xml:space="preserve"{attr}>{html.escape(stuk)}</text>')
+            if onderlijnd:  # de lijn zelf tekenen: zo staat ze er ook in een leeg invulvak
+                uit.append(f'<rect x="{RAND + x * CW}" y="{top + CH - 3}" width="{(eind - x) * CW}" height="1" fill="{fg or VOOR}"/>')
             x = eind
     uit.append("</g></svg>")
     return "\n".join(uit) + "\n"

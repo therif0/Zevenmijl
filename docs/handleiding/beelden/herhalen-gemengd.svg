@@ -19,18 +19,15 @@
 <rect x="62" y="116" width="279" height="18" fill="#ffff00"/>
 <text x="8" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="62" y="129" textLength="279" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#000000"> [x] Getallen                  </text>
-<text x="359" y="129" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
 <text x="1079" y="129" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="147" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Hoofdrekenen                </text>
-<text x="359" y="147" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
+<text x="17" y="147" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Hoofdrekenen                                                                                                </text>
 <text x="1079" y="147" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="17" y="165" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Cijferen                                                                                                    </text>
 <text x="1079" y="165" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="183" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="183" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Breuken                     </text>
-<text x="359" y="183" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
+<text x="17" y="183" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Breuken                                                                                                     </text>
 <text x="1079" y="183" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="201" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="17" y="201" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Procenten                                                                                                   </text>
@@ -65,14 +62,14 @@
 <text x="17" y="363" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Werkwoordspelling                                                                                           </text>
 <text x="1079" y="363" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="381" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordsoorten                </text>
-<text x="359" y="381" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
+<text x="17" y="381" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordsoorten                                                                                                </text>
 <text x="1079" y="381" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="17" y="399" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Spelling                                                                                                    </text>
 <text x="1079" y="399" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="417" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="417" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordenschat                                                                                                </text>
+<text x="17" y="417" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordenschat                </text>
+<text x="359" y="417" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
 <text x="1079" y="417" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="435" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="17" y="435" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Begrijpend lezen            </text>
@@ -84,7 +81,8 @@
 <text x="44" y="471" textLength="45" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#ffff00" font-weight="bold">FRANS</text>
 <text x="1079" y="471" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="489" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
-<text x="17" y="489" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordenschat                                                                                                </text>
+<text x="17" y="489" textLength="342" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Woordenschat                </text>
+<text x="359" y="489" textLength="153" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#9e9e9e">nog niet geoefend</text>
 <text x="1079" y="489" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="8" y="507" textLength="9" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#767676">│</text>
 <text x="17" y="507" textLength="1062" lengthAdjust="spacingAndGlyphs" xml:space="preserve" fill="#d0d0d0">      [x] Lidwoorden en naamwoorden                                                                                   </text>

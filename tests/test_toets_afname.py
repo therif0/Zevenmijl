@@ -168,6 +168,17 @@ class TestAfname(Kind):
         af, einde = self.maak(t, [VOLGENDE, ("klik_op", ord("2"))])
         self.assertEqual((af.staat, einde), (AF.INGELEVERD, True))
 
+    def test_de_regel_met_lege_vragen_blijft_in_het_vak(self):
+        self.maak(toets_van(M.Regel(TAFELS, ((1, 15),))), ["7", "\n", *[VOLGENDE] * 14])
+        r = self.beeld.split("\n")
+        boven = next(i for i, t in enumerate(r) if "Inleveren?" in t)
+        a, b = r[boven].index("╭"), r[boven].rindex("╮")
+        tekst = " ".join(t[a + 1:b].strip() for t in r[boven + 1:boven + 5])
+        self.assertIn("1 vraag ingevuld, 14 nog leeg: vraag 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12 en …", tekst)
+        self.assertIn("Daarna kan je niets meer veranderen.", tekst)
+        for t in r[boven + 1:boven + 8]:
+            self.assertEqual((t[a], t[b]), ("│", "│"), t)
+
     def test_stoppen_vraagt_eerst(self):
         t = toets_van(TAFELS)
         af, einde = self.maak(t, ["7", ESC, "\n"])                       # Nee, verder staat klaar

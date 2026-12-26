@@ -3,7 +3,12 @@
 Doe dit na een nieuwe hoofd- of tussenversie (bv. 1.0.0), op je eigen computer en op een kopie van de gegevens
 (`LEERAVONTUUR_DATA`). Na een kleine herstelversie volstaat wat in de [CHANGELOG](../CHANGELOG.md) staat. Vink af wat
 klopt; schrijf op wat niet klopt (of druk **F12** in het programma). Starten: `python3 leeravontuur.py` in
-de map van het programma. Nagekeken tegen versie 0.99.8, aangevuld tot 1.77.0.
+de map van het programma. Nagekeken tegen versie 0.99.8, aangevuld tot 1.77.1.
+
+## 0ap. Nieuw in 1.77.1 (± 3 minuten)
+- [ ] *Winkel › Accessoires*, het zakhorloge: hangt het onder de kin?
+- [ ] Een toets met 15 vragen, vul er 1 in en ga naar het einde: past de regel *… nog leeg* in het vak?
+- [ ] *Ouder/leraar › Antwoorden*, een vraag waar je kind vakjes kleurde: begrijp je het juiste antwoord?
 
 ## 0ao. Nieuw in 1.77.0: sommen op maat (± 10 minuten)
 - [ ] *Hoofdrekenen › Optellen en aftrekken*, 20 vragen in het leerjaar van je kind: zijn het sommen die je kind uit het hoofd kan maken? En met *Moeilijk*?

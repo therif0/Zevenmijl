@@ -13,7 +13,7 @@ from fractions import Fraction
 
 from . import foutlog, leerlijnen, licht
 from .leerjaren import LEERJAREN, NAMEN
-from .modellen import LETTERS
+from .modellen import LETTERS, raster_netjes
 from .getal import ENKELVOUD, GetypteBreuk, fmt, fmt_breuk, lees_breuk, lees_getal, met_punt_als_komma
 from .vaardigheden import DENKFOUTEN, Vaardigheid, registreer
 from .werkwijze import NOG_NIET, met_punt
@@ -90,7 +90,7 @@ class Vraag:
     @property
     def verwacht(self):
         if self.verwacht_tekst:
-            return self.verwacht_tekst
+            return raster_netjes(self.verwacht_tekst)
         if isinstance(self.antwoord, str):
             tekst = self.antwoord
         elif isinstance(self.antwoord, Fraction):

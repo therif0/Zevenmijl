@@ -3,7 +3,7 @@ import random
 import unittest
 
 from leeravontuur.kern.instellingen import Instellingen
-from leeravontuur.kern.modellen import Grondplan, Rasterveld, lees_raster, raster_tekst
+from leeravontuur.kern.modellen import Grondplan, Rasterveld, lees_raster, raster_netjes, raster_tekst, raster_vakjes, raster_zin
 from leeravontuur.kern.wiskunde import figuren as F
 from leeravontuur.kern.wiskunde.spiegelen import SPIEGELEN, lees, spiegel
 from leeravontuur.terminal import modellen as TM
@@ -21,6 +21,22 @@ class TestRasterveld(unittest.TestCase):
         self.assertIsNone(lees_raster(""))
         self.assertIsNone(lees_raster("6 vakjes gekleurd"))
         self.assertEqual(lees_raster("de groene vakjes (rij,kolom: 1,3 0,3)"), "0,3 1,3")
+
+    def test_het_juiste_antwoord_in_gewone_taal(self):
+        """Overal waar we het tonen, ook bij een antwoord van vroeger; de vraag zelf blijft zoals ze is (de vingerafdruk van een toets)."""
+        self.assertEqual(raster_zin({(0, 9), (0, 10), (1, 9), (1, 10)}), "rij 1 en 2: vakje 10 en 11")
+        self.assertEqual(raster_zin({(0, 0), (0, 1), (0, 2), (0, 4), (2, 3)}), "rij 1: vakje 1 tot 3 en 5 · rij 3: vakje 4")
+        self.assertEqual(raster_netjes("de groene vakjes (rij,kolom: 0,9 1,9)"), "de groene vakjes (rij 1 en 2: vakje 10)")
+        self.assertEqual(raster_netjes("Het is 0,9 (bijna 1,9)"), "Het is 0,9 (bijna 1,9)")
+        rng = random.Random(4)
+        for _ in range(200):
+            vakjes = {(rng.randrange(8), rng.randrange(14)) for _ in range(rng.randint(1, 30))}
+            self.assertEqual(raster_vakjes(f"de groene vakjes ({raster_zin(vakjes)})"), vakjes)
+        for soort in ("spiegel_h", "spiegel_v", "verschuiven"):
+            v = SPIEGELEN.maak("5", rng=random.Random(2), data={"soort": soort})
+            self.assertIn("(rij,kolom: ", v.verwacht_tekst)
+            self.assertNotIn("rij,kolom", v.verwacht)
+            self.assertEqual(SPIEGELEN.lees_vraag(v, v.verwacht), v.antwoord)
 
     def test_geregistreerd(self):
         self.assertIn("raster", INVOER)

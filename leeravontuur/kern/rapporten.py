@@ -15,6 +15,8 @@ from pathlib import Path
 from .. import NAAM
 from . import catalogus, herhaling, klok, leerjaren, regelmaat, vaardigheden, vervagen
 from .getal import met_eenheid
+from .modellen import gegeven_netjes, raster_kort, raster_netjes
+from .reeks import vraag_netjes
 from . import snelrekenen as SR
 
 DAGEN = ["ma", "di", "wo", "do", "vr", "za", "zo"]
@@ -270,8 +272,8 @@ def regels(r, indeling=None):
         uit += [("", ""), ("LAATSTE FOUTEN", "accent")]
         for a in reversed(fouten):
             tijd = a["tijdstip"][8:10] + "/" + a["tijdstip"][5:7] + " " + a["tijdstip"][11:16]
-            juist = f" (juist: {a['verwacht']})" if a.get("verwacht") else ""
-            uit.append((f"  {tijd}  {a['vraag']}  schreef {a['gegeven'] or '—'}{juist}", ""))
+            juist = f" (juist: {raster_netjes(a['verwacht'])})" if a.get("verwacht") else ""
+            uit.append((f"  {tijd}  {vraag_netjes(a['vraag'])}  schreef {gegeven_netjes(a['gegeven'], a.get('verwacht')) or '—'}{juist}", ""))
     return uit
 
 
@@ -361,7 +363,7 @@ def exporteer(r, map_, indeling=None):
             vak, domein, _ = (indeling or {}).get(bron, ("", "", ""))
             w.writerow([a["tijdstip"].replace("T", " ")[:16], catalogus.naam(a["vaardigheid"]),
                         leerjaren.NAMEN.get(a["leerjaar"], a["leerjaar"]), MODI.get(a["modus"], a["modus"]),
-                        a["vraag"], a["gegeven"], a.get("verwacht") or "", "ja" if a["juist"] else "nee",
+                        vraag_netjes(a["vraag"]), gegeven_netjes(a["gegeven"], a.get("verwacht")), raster_netjes(a.get("verwacht")), "ja" if a["juist"] else "nee",
                         catalogus.denkfout(_denkfout(a)) if _denkfout(a) else "",
                         f"{a['tijd_ms'] / 1000:.1f}".replace(".", ","), "ja" if a["hulp"] else "nee", vak, domein])
     txt_pad.write_text("\n".join(t for t, _ in regels(r, indeling)) + "\n", encoding="utf-8")
@@ -381,17 +383,6 @@ def exporteer_alles(opslag, kind, map_):
 
 
 # ---- het logboek voor de ouder (#24): elk antwoord, en een vraag terug in de herhaalbak -------------------
-
-def vraag_netjes(vraag):
-    """Een bewaarde vraag zoals de ouder ze leest. Bij het bewaren kwam er soms nog ' ?' achter een vraag die er al
-    een had ('…figuur? ?', '195 min = ? u ? min ?'): dan valt die weg."""
-    vraag = (vraag or "").strip()
-    if vraag.endswith(" ?") and "?" in vraag[:-2]:
-        vraag = vraag[:-2].rstrip()
-    if vraag.endswith((". ?", ": ?")):  # een opdracht ("Kleur 30 % van het honderdveld."): geen vraagteken
-        vraag = vraag[:-2]
-    return vraag
-
 
 def vraag_kort(vraag, gegeven):
     """De vraag met het antwoord van het kind erin: '7 × 8 = ?' + '54' -> '7 × 8 = 54', anders 'vraag → 54'."""
@@ -415,8 +406,8 @@ def antwoorden_lijst(opslag, kind_id, aantal=50):
         extra = _json_veilig(a.get("extra"))
         uit.append(dict(
             wanneer=_wanneer(a["tijdstip"]), juist=bool(a["juist"]), naam=naam(a["vaardigheid"]),
-            vraag=vraag_netjes(a["vraag"]), gegeven=(a["gegeven"] or "").strip(),
-            verwacht=(a.get("verwacht") or "").strip(),
+            vraag=vraag_netjes(a["vraag"]), gegeven=gegeven_netjes(a["gegeven"], a.get("verwacht")),
+            verwacht=raster_netjes(a.get("verwacht")).strip(),
             denkfout=catalogus.denkfout(_denkfout(a)) if _denkfout(a) else "",
             klad=[r for r in extra.get("klad", []) if isinstance(r, str)] if isinstance(extra, dict) else [],
             tijd_s=round((a["tijd_ms"] or 0) / 1000), hulp=bool(a["hulp"]),
@@ -427,7 +418,8 @@ def antwoorden_lijst(opslag, kind_id, aantal=50):
 
 def antwoord_tekst(a, breedte):
     """Eén regel in de lijst Antwoorden: 'naam · vraag met antwoord  (juist: …)'. Is ze te lang, dan wordt alleen de
-    vraag ingekort: het antwoord van het kind en het juiste antwoord blijven altijd staan."""
+    vraag ingekort: het antwoord van het kind en het juiste antwoord blijven staan. Van gekleurde vakjes staat er hoeveel (Enter = welke)."""
+    a = {**a, "gegeven": raster_kort(a["gegeven"]), "verwacht": "" if raster_kort(a["verwacht"]) != a["verwacht"] else a["verwacht"]}
     juist = f"  (juist: {a['verwacht']})" if not a["juist"] and a["verwacht"] else ""
     tekst = f"{a['naam']} · {vraag_kort(a['vraag'], a['gegeven'])}{juist}"
     if len(tekst) <= breedte:
@@ -436,7 +428,8 @@ def antwoord_tekst(a, breedte):
     hoofd = f"{a['naam']} · " + (vraag_kort(a["vraag"], a["gegeven"]) if ingevuld else a["vraag"])
     staart = juist if ingevuld else f" → {a['gegeven']}{juist}"
     ruimte = max(10, breedte - len(staart))
-    return (hoofd[:ruimte - 1].rstrip(" ,") + "…" if len(hoofd) > ruimte else hoofd) + staart
+    tekst = (hoofd[:ruimte - 1].rstrip(" ,") + "…" if len(hoofd) > ruimte else hoofd) + staart
+    return tekst if len(tekst) <= breedte else tekst[:breedte - 1].rstrip(" ,") + "…"   # nooit over de rand
 
 
 def _json_veilig(tekst):
@@ -455,7 +448,7 @@ def punten_regels(opslag, kind_id, aantal=30):
         tekst = f"{begin}  {p['reden']}"
         a = opslag.antwoord_met_sleutel(kind_id, p["sleutel"], p["tijdstip"]) if p.get("sleutel") else None
         if a:
-            tekst += " · " + vraag_kort(a["vraag"], a["gegeven"])
+            tekst += " · " + vraag_kort(a["vraag"], raster_kort(gegeven_netjes(a["gegeven"], a.get("verwacht"))))
         if len(tekst) > LEZER:
             tekst = tekst[:LEZER - 1].rstrip(" ,") + "…"
         uit.append((tekst, ((len(begin) - 5, 5, "goed"),) if p["punten"] > 0 else ""))  # een aankoop is geen fout

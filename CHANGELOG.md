@@ -2,6 +2,13 @@
 
 In gewone taal: wat er bij elke versie veranderde voor het kind en de ouder.
 
+## 1.77.1 — Het zakhorloge hangt waar het hoort
+- **Het zakhorloge uit de winkel** hangt nu aan zijn ketting onder de kin. Het leek of het maatje iets rookte.
+- **Een toets inleveren:** staan er nog veel vragen leeg, dan loopt die regel niet meer over de rand.
+- **Vakjes kleuren:** het juiste antwoord staat er nu in gewone taal, bv. *rij 1 en 2: vakje 10 en 11*. Ook bij de antwoorden van vroeger.
+- **Een schermafdruk** (in de handleiding en bij een melding met `F12`) toont nu ook de lijn van een leeg invulvak.
+- **In het resultaat en de verslagen** staat er geen vraagteken meer achter een vraag die al af is.
+
 ## 1.77.0 — Sommen op maat van het leerjaar
 - ***Optellen en aftrekken* past weer bij het leerjaar.** Er kwamen te veel moeilijke kommagetallen. Nu:
   - 3de leerjaar: gehele getallen tot 1 000, zoals het was;

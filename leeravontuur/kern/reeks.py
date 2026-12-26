@@ -112,6 +112,22 @@ def vraagtekst(v):
     return tekst if tekst.endswith("?") or v.invoer in HELE_VRAAG else tekst + " ?"   # de bewaarde vraag van de andere onderwerpen blijft
 
 
+def vraag_netjes(vraag):
+    """Een bewaarde vraag zoals wij ze tonen. Bij het bewaren kwam er soms nog ' ?' achter een vraag die er al
+    een had ('…figuur? ?', '195 min = ? u ? min ?'): dan valt die weg."""
+    vraag = (vraag or "").strip()
+    if vraag.endswith(" ?") and "?" in vraag[:-2]:
+        vraag = vraag[:-2].rstrip()
+    if vraag.endswith((". ?", ": ?")):  # een opdracht ("Kleur 30 % van het honderdveld."): geen vraagteken
+        vraag = vraag[:-2]
+    return vraag
+
+
+def toon_vraag(v):
+    """De vraag voor het kind of de ouder, op het scherm en in een verslag. vraagtekst is wat we bewaren."""
+    return vraag_netjes(vraagtekst(v))
+
+
 def is_lang(vaardigheid):
     o = ONDERWERPEN.get(vaardigheid)
     return bool(o and o.lang)

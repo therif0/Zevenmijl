@@ -374,7 +374,7 @@ def _(d):
     oefen(d, 1, 3)
     d.wacht("Vrij oefenen")
     for _ in range(40):  # een getal dat tussen twee streepjes ligt
-        d.zoek("Duid", OPNIEUW)
+        d.zoek("Duid", OPNIEUW, keer=150)
         t = scherm_tekst(d)
         x = Decimal(re.search(r"Duid (-?[\d,]+) aan", t).group(1).replace(",", "."))
         regels = t.split("\n")
@@ -887,7 +887,7 @@ def _(d):
     oefen(d, 0, 2)
     for _ in range(80):
         time.sleep(0.15)
-        if re.search(r"\d\. .* = ", scherm_tekst(d)) and "Alles is juist" in scherm_tekst(d):
+        if re.search(r" 1  .* = ", scherm_tekst(d)) and "Alles is juist" in scherm_tekst(d):
             break
         d.toets(*OPNIEUW)
     d.toets("Down")

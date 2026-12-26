@@ -26,6 +26,7 @@ from . import vak
 from .indeling import Rechthoek, oefenscherm
 from .oefenaar import HerspeelFout, Oefenaar
 from .scherm import ENTER, ENTER_TOETS, ESC, HULP, NIET_GELEERD, NIETS, TAAL, TAB, TijdOp, teken_van
+from .tekst import regels
 from .vraag_gewoon import REGEL_NAKIJKEN, RUSTIG
 from .werkwijze import INVOER, KLAD
 
@@ -260,8 +261,8 @@ class ToetsOefenaar(Oefenaar):
             if leeg:
                 nummers = opsomming([i + 1 for i in leeg]) if len(leeg) <= 12 else opsomming([i + 1 for i in leeg[:11]] + ["…"])
                 zin += f", {len(leeg)} nog leeg: vraag {nummers}"
-            s.put(r.y + 2, r.x + (r.w - len(zin)) // 2, zin, "bold")
-            s.put(r.y + 3, r.x + (r.w - len(NA)) // 2, NA, "dim")
+            for y, (regel, rol) in enumerate([*((t, "bold") for t in regels(zin, r.w - 6)), (NA, "dim")], r.y + 2):
+                s.put(y, r.x + (r.w - len(regel)) // 2, regel, rol)
             knoppen = [(f"[1] naar vraag {naar + 1}", ord("1")), ("[2] inleveren", ord("2"))]
             x = r.x + (r.w - sum(len(k) + 6 for k, _ in knoppen) + 6) // 2
             for tekst, actie in knoppen:
