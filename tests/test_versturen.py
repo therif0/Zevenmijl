@@ -17,6 +17,7 @@ from leeravontuur.kern import feedback
 from leeravontuur.kern.opslag import Opslag
 from leeravontuur.papier import meldingpakje as MP
 from leeravontuur.papier import openen
+from leeravontuur.papier import schermbeeld as SB
 
 from tests.test_ouder import WW, OuderBasis
 from tests.test_schermen import ESC, OK
@@ -76,6 +77,12 @@ class TestPakje(unittest.TestCase):
         self.assertIn(" <7 & 8>", teksten)
         for kleur in ("#ff8700", "#303030", 'font-weight="bold"'):
             self.assertIn(kleur, svg)
+
+    def test_een_leeg_invulvak_heeft_zijn_lijn(self):
+        """De lijn onder een leeg vak is alles wat je ervan ziet: zonder leek het of je nergens kon typen."""
+        svg = MP.afdruk([[["Naam: ", 252, -1, 0], [" " * 10, 252, -1, SB.ONDERLIJND], [" ok", 252, -1, 0]]], set())
+        lijnen = [r for r in xml.dom.minidom.parseString(svg).getElementsByTagName("rect") if r.getAttribute("height") == "1"]
+        self.assertEqual([(r.getAttribute("x"), r.getAttribute("width")) for r in lijnen], [(str(SB.RAND + 6 * SB.CW), str(10 * SB.CW))])
 
     def test_een_naam_verschuift_de_rand_niet(self):
         for naam in ("Lien", "Jo", "Maximiliaan-Alexander"):
